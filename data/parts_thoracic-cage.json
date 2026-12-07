@@ -1,0 +1,378 @@
+[
+ {
+  "name": "manubrium",
+  "bone": "manubrium",
+  "group": "Sternum",
+  "side": "mid",
+  "colour": "#e0b771",
+  "source": "BodyParts3D 4.0 FJ3290"
+ },
+ {
+  "name": "body of sternum",
+  "bone": "body of sternum",
+  "group": "Sternum",
+  "side": "mid",
+  "colour": "#ce8545",
+  "source": "BodyParts3D 4.0 FJ3178"
+ },
+ {
+  "name": "xiphoid process",
+  "bone": "xiphoid process",
+  "group": "Sternum",
+  "side": "mid",
+  "colour": "#a8bc69",
+  "source": "BodyParts3D 4.0 FJ3153"
+ },
+ {
+  "name": "right first rib",
+  "bone": "first rib",
+  "group": "True ribs",
+  "side": "right",
+  "colour": "#d37d6f",
+  "source": "BodyParts3D 4.0 FJ3334"
+ },
+ {
+  "name": "right second rib",
+  "bone": "second rib",
+  "group": "True ribs",
+  "side": "right",
+  "colour": "#fda293",
+  "source": "BodyParts3D 4.0 FJ3336"
+ },
+ {
+  "name": "right third rib",
+  "bone": "third rib",
+  "group": "True ribs",
+  "side": "right",
+  "colour": "#d37d6f",
+  "source": "BodyParts3D 4.0 FJ3338"
+ },
+ {
+  "name": "right fourth rib",
+  "bone": "fourth rib",
+  "group": "True ribs",
+  "side": "right",
+  "colour": "#fda293",
+  "source": "BodyParts3D 4.0 FJ3340"
+ },
+ {
+  "name": "right fifth rib",
+  "bone": "fifth rib",
+  "group": "True ribs",
+  "side": "right",
+  "colour": "#d37d6f",
+  "source": "BodyParts3D 4.0 FJ3342"
+ },
+ {
+  "name": "right sixth rib",
+  "bone": "sixth rib",
+  "group": "True ribs",
+  "side": "right",
+  "colour": "#fda293",
+  "source": "BodyParts3D 4.0 FJ3344"
+ },
+ {
+  "name": "right seventh rib",
+  "bone": "seventh rib",
+  "group": "True ribs",
+  "side": "right",
+  "colour": "#d37d6f",
+  "source": "BodyParts3D 4.0 FJ3346"
+ },
+ {
+  "name": "right eighth rib",
+  "bone": "eighth rib",
+  "group": "False ribs",
+  "side": "right",
+  "colour": "#caacff",
+  "source": "BodyParts3D 4.0 FJ3347"
+ },
+ {
+  "name": "right ninth rib",
+  "bone": "ninth rib",
+  "group": "False ribs",
+  "side": "right",
+  "colour": "#a486d7",
+  "source": "BodyParts3D 4.0 FJ3348"
+ },
+ {
+  "name": "right tenth rib",
+  "bone": "tenth rib",
+  "group": "False ribs",
+  "side": "right",
+  "colour": "#caacff",
+  "source": "BodyParts3D 4.0 FJ3330"
+ },
+ {
+  "name": "right eleventh rib",
+  "bone": "eleventh rib",
+  "group": "Floating ribs",
+  "side": "right",
+  "colour": "#00afa9",
+  "source": "BodyParts3D 4.0 FJ3331"
+ },
+ {
+  "name": "right twelfth rib",
+  "bone": "twelfth rib",
+  "group": "Floating ribs",
+  "side": "right",
+  "colour": "#47d6cf",
+  "source": "BodyParts3D 4.0 FJ3332"
+ },
+ {
+  "name": "right first costal cartilage",
+  "bone": "first costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3333"
+ },
+ {
+  "name": "right second costal cartilage",
+  "bone": "second costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3335"
+ },
+ {
+  "name": "right third costal cartilage",
+  "bone": "third costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3337"
+ },
+ {
+  "name": "right fourth costal cartilage",
+  "bone": "fourth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3339"
+ },
+ {
+  "name": "right fifth costal cartilage",
+  "bone": "fifth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3341"
+ },
+ {
+  "name": "right sixth costal cartilage",
+  "bone": "sixth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3343"
+ },
+ {
+  "name": "right seventh costal cartilage",
+  "bone": "seventh costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3345"
+ },
+ {
+  "name": "right eighth costal cartilage",
+  "bone": "eighth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "right ninth costal cartilage",
+  "bone": "ninth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "right tenth costal cartilage",
+  "bone": "tenth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "right",
+  "colour": "#b8d7df",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "left first rib",
+  "bone": "first rib",
+  "group": "True ribs",
+  "side": "left",
+  "colour": "#d37d6f",
+  "source": "BodyParts3D 4.0 FJ3228"
+ },
+ {
+  "name": "left second rib",
+  "bone": "second rib",
+  "group": "True ribs",
+  "side": "left",
+  "colour": "#fda293",
+  "source": "BodyParts3D 4.0 FJ3229"
+ },
+ {
+  "name": "left third rib",
+  "bone": "third rib",
+  "group": "True ribs",
+  "side": "left",
+  "colour": "#d37d6f",
+  "source": "BodyParts3D 4.0 FJ3230"
+ },
+ {
+  "name": "left fourth rib",
+  "bone": "fourth rib",
+  "group": "True ribs",
+  "side": "left",
+  "colour": "#fda293",
+  "source": "BodyParts3D 4.0 FJ3231"
+ },
+ {
+  "name": "left fifth rib",
+  "bone": "fifth rib",
+  "group": "True ribs",
+  "side": "left",
+  "colour": "#d37d6f",
+  "source": "BodyParts3D 4.0 FJ3232"
+ },
+ {
+  "name": "left sixth rib",
+  "bone": "sixth rib",
+  "group": "True ribs",
+  "side": "left",
+  "colour": "#fda293",
+  "source": "BodyParts3D 4.0 FJ3233"
+ },
+ {
+  "name": "left seventh rib",
+  "bone": "seventh rib",
+  "group": "True ribs",
+  "side": "left",
+  "colour": "#d37d6f",
+  "source": "BodyParts3D 4.0 FJ3234"
+ },
+ {
+  "name": "left eighth rib",
+  "bone": "eighth rib",
+  "group": "False ribs",
+  "side": "left",
+  "colour": "#caacff",
+  "source": "BodyParts3D 4.0 FJ3235"
+ },
+ {
+  "name": "left ninth rib",
+  "bone": "ninth rib",
+  "group": "False ribs",
+  "side": "left",
+  "colour": "#a486d7",
+  "source": "BodyParts3D 4.0 FJ3236"
+ },
+ {
+  "name": "left tenth rib",
+  "bone": "tenth rib",
+  "group": "False ribs",
+  "side": "left",
+  "colour": "#caacff",
+  "source": "BodyParts3D 4.0 FJ3225"
+ },
+ {
+  "name": "left eleventh rib",
+  "bone": "eleventh rib",
+  "group": "Floating ribs",
+  "side": "left",
+  "colour": "#00afa9",
+  "source": "BodyParts3D 4.0 FJ3226"
+ },
+ {
+  "name": "left twelfth rib",
+  "bone": "twelfth rib",
+  "group": "Floating ribs",
+  "side": "left",
+  "colour": "#47d6cf",
+  "source": "BodyParts3D 4.0 FJ3227"
+ },
+ {
+  "name": "left first costal cartilage",
+  "bone": "first costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3239"
+ },
+ {
+  "name": "left second costal cartilage",
+  "bone": "second costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3242"
+ },
+ {
+  "name": "left third costal cartilage",
+  "bone": "third costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3245"
+ },
+ {
+  "name": "left fourth costal cartilage",
+  "bone": "fourth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3248"
+ },
+ {
+  "name": "left fifth costal cartilage",
+  "bone": "fifth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3251"
+ },
+ {
+  "name": "left sixth costal cartilage",
+  "bone": "sixth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3254"
+ },
+ {
+  "name": "left seventh costal cartilage",
+  "bone": "seventh costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "BodyParts3D 4.0 FJ3255"
+ },
+ {
+  "name": "left eighth costal cartilage",
+  "bone": "eighth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "left ninth costal cartilage",
+  "bone": "ninth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "left tenth costal cartilage",
+  "bone": "tenth costal cartilage",
+  "group": "Costal cartilages",
+  "side": "left",
+  "colour": "#b8d7df",
+  "source": "Modelled in Blender, simplified"
+ }
+]

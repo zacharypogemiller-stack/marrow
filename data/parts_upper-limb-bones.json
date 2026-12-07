@@ -1,0 +1,514 @@
+[
+ {
+  "name": "right clavicle",
+  "bone": "clavicle",
+  "group": "Shoulder girdle",
+  "side": "right",
+  "colour": "#cfa354",
+  "source": "BodyParts3D 4.0 FJ3362"
+ },
+ {
+  "name": "right scapula",
+  "bone": "scapula",
+  "group": "Shoulder girdle",
+  "side": "right",
+  "colour": "#76be86",
+  "source": "BodyParts3D 4.0 FJ3384"
+ },
+ {
+  "name": "right humerus",
+  "bone": "humerus",
+  "group": "Arm",
+  "side": "right",
+  "colour": "#5eb6e6",
+  "source": "BodyParts3D 4.0 FJ3368"
+ },
+ {
+  "name": "right radius",
+  "bone": "radius",
+  "group": "Forearm",
+  "side": "right",
+  "colour": "#e89081",
+  "source": "BodyParts3D 4.0 FJ3349"
+ },
+ {
+  "name": "right ulna",
+  "bone": "ulna",
+  "group": "Forearm",
+  "side": "right",
+  "colour": "#b59be6",
+  "source": "BodyParts3D 4.0 FJ3391"
+ },
+ {
+  "name": "right scaphoid",
+  "bone": "scaphoid",
+  "group": "Carpal bones",
+  "side": "right",
+  "colour": "#ff9cac",
+  "source": "BodyParts3D 4.0 FJ3383"
+ },
+ {
+  "name": "right lunate",
+  "bone": "lunate",
+  "group": "Carpal bones",
+  "side": "right",
+  "colour": "#d78951",
+  "source": "BodyParts3D 4.0 FJ3374"
+ },
+ {
+  "name": "right triquetral",
+  "bone": "triquetral",
+  "group": "Carpal bones",
+  "side": "right",
+  "colour": "#d0bf5e",
+  "source": "BodyParts3D 4.0 FJ3390"
+ },
+ {
+  "name": "right pisiform",
+  "bone": "pisiform",
+  "group": "Carpal bones",
+  "side": "right",
+  "colour": "#6cb26f",
+  "source": "BodyParts3D 4.0 FJ3382"
+ },
+ {
+  "name": "right trapezium",
+  "bone": "trapezium",
+  "group": "Carpal bones",
+  "side": "right",
+  "colour": "#47d6cf",
+  "source": "BodyParts3D 4.0 FJ3388"
+ },
+ {
+  "name": "right capitate",
+  "bone": "capitate",
+  "group": "Carpal bones",
+  "side": "right",
+  "colour": "#afb5ff",
+  "source": "BodyParts3D 4.0 FJ3361"
+ },
+ {
+  "name": "right hamate",
+  "bone": "hamate",
+  "group": "Carpal bones",
+  "side": "right",
+  "colour": "#c483c7",
+  "source": "BodyParts3D 4.0 FJ3367"
+ },
+ {
+  "name": "right trapezoid",
+  "bone": "trapezoid",
+  "group": "Carpal bones",
+  "side": "right",
+  "colour": "#45aade",
+  "source": "BodyParts3D 4.0 FJ3389"
+ },
+ {
+  "name": "right first metacarpal bone",
+  "bone": "first metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "right",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3350"
+ },
+ {
+  "name": "right second metacarpal bone",
+  "bone": "second metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "right",
+  "colour": "#f0ad7f",
+  "source": "BodyParts3D 4.0 FJ3352"
+ },
+ {
+  "name": "right third metacarpal bone",
+  "bone": "third metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "right",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3354"
+ },
+ {
+  "name": "right fourth metacarpal bone",
+  "bone": "fourth metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "right",
+  "colour": "#f0ad7f",
+  "source": "BodyParts3D 4.0 FJ3356"
+ },
+ {
+  "name": "right fifth metacarpal bone",
+  "bone": "fifth metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "right",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3358"
+ },
+ {
+  "name": "proximal phalanx of right thumb",
+  "bone": "proximal phalanx of thumb",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3327"
+ },
+ {
+  "name": "distal phalanx of right thumb",
+  "bone": "distal phalanx of thumb",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3198"
+ },
+ {
+  "name": "proximal phalanx of right index finger",
+  "bone": "proximal phalanx of index finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3322"
+ },
+ {
+  "name": "middle phalanx of right index finger",
+  "bone": "middle phalanx of index finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3303"
+ },
+ {
+  "name": "distal phalanx of right index finger",
+  "bone": "distal phalanx of index finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3193"
+ },
+ {
+  "name": "proximal phalanx of right middle finger",
+  "bone": "proximal phalanx of middle finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3325"
+ },
+ {
+  "name": "middle phalanx of right middle finger",
+  "bone": "middle phalanx of middle finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3306"
+ },
+ {
+  "name": "distal phalanx of right middle finger",
+  "bone": "distal phalanx of middle finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3196"
+ },
+ {
+  "name": "proximal phalanx of right ring finger",
+  "bone": "proximal phalanx of ring finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3326"
+ },
+ {
+  "name": "middle phalanx of right ring finger",
+  "bone": "middle phalanx of ring finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3292"
+ },
+ {
+  "name": "distal phalanx of right ring finger",
+  "bone": "distal phalanx of ring finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3197"
+ },
+ {
+  "name": "proximal phalanx of right little finger",
+  "bone": "proximal phalanx of little finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3323"
+ },
+ {
+  "name": "middle phalanx of right little finger",
+  "bone": "middle phalanx of little finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3304"
+ },
+ {
+  "name": "distal phalanx of right little finger",
+  "bone": "distal phalanx of little finger",
+  "group": "Phalanges of the hand",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3194"
+ },
+ {
+  "name": "left clavicle",
+  "bone": "clavicle",
+  "group": "Shoulder girdle",
+  "side": "left",
+  "colour": "#cfa354",
+  "source": "BodyParts3D 4.0 FJ3237"
+ },
+ {
+  "name": "left scapula",
+  "bone": "scapula",
+  "group": "Shoulder girdle",
+  "side": "left",
+  "colour": "#76be86",
+  "source": "BodyParts3D 4.0 FJ3279"
+ },
+ {
+  "name": "left humerus",
+  "bone": "humerus",
+  "group": "Arm",
+  "side": "left",
+  "colour": "#5eb6e6",
+  "source": "BodyParts3D 4.0 FJ3262"
+ },
+ {
+  "name": "left radius",
+  "bone": "radius",
+  "group": "Forearm",
+  "side": "left",
+  "colour": "#e89081",
+  "source": "BodyParts3D 4.0 FJ3277"
+ },
+ {
+  "name": "left ulna",
+  "bone": "ulna",
+  "group": "Forearm",
+  "side": "left",
+  "colour": "#b59be6",
+  "source": "BodyParts3D 4.0 FJ3286"
+ },
+ {
+  "name": "left scaphoid",
+  "bone": "scaphoid",
+  "group": "Carpal bones",
+  "side": "left",
+  "colour": "#ff9cac",
+  "source": "BodyParts3D 4.0 FJ3278"
+ },
+ {
+  "name": "left lunate",
+  "bone": "lunate",
+  "group": "Carpal bones",
+  "side": "left",
+  "colour": "#d78951",
+  "source": "BodyParts3D 4.0 FJ3268"
+ },
+ {
+  "name": "left triquetral",
+  "bone": "triquetral",
+  "group": "Carpal bones",
+  "side": "left",
+  "colour": "#d0bf5e",
+  "source": "BodyParts3D 4.0 FJ3285"
+ },
+ {
+  "name": "left pisiform",
+  "bone": "pisiform",
+  "group": "Carpal bones",
+  "side": "left",
+  "colour": "#6cb26f",
+  "source": "BodyParts3D 4.0 FJ3276"
+ },
+ {
+  "name": "left trapezium",
+  "bone": "trapezium",
+  "group": "Carpal bones",
+  "side": "left",
+  "colour": "#47d6cf",
+  "source": "BodyParts3D 4.0 FJ3283"
+ },
+ {
+  "name": "left capitate",
+  "bone": "capitate",
+  "group": "Carpal bones",
+  "side": "left",
+  "colour": "#afb5ff",
+  "source": "BodyParts3D 4.0 FJ3257"
+ },
+ {
+  "name": "left hamate",
+  "bone": "hamate",
+  "group": "Carpal bones",
+  "side": "left",
+  "colour": "#c483c7",
+  "source": "BodyParts3D 4.0 FJ3261"
+ },
+ {
+  "name": "left trapezoid",
+  "bone": "trapezoid",
+  "group": "Carpal bones",
+  "side": "left",
+  "colour": "#45aade",
+  "source": "BodyParts3D 4.0 FJ3284"
+ },
+ {
+  "name": "left first metacarpal bone",
+  "bone": "first metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "left",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3240"
+ },
+ {
+  "name": "left second metacarpal bone",
+  "bone": "second metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "left",
+  "colour": "#f0ad7f",
+  "source": "BodyParts3D 4.0 FJ3243"
+ },
+ {
+  "name": "left third metacarpal bone",
+  "bone": "third metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "left",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3246"
+ },
+ {
+  "name": "left fourth metacarpal bone",
+  "bone": "fourth metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "left",
+  "colour": "#f0ad7f",
+  "source": "BodyParts3D 4.0 FJ3249"
+ },
+ {
+  "name": "left fifth metacarpal bone",
+  "bone": "fifth metacarpal bone",
+  "group": "Metacarpal bones",
+  "side": "left",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3252"
+ },
+ {
+  "name": "proximal phalanx of left thumb",
+  "bone": "proximal phalanx of thumb",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3318"
+ },
+ {
+  "name": "distal phalanx of left thumb",
+  "bone": "distal phalanx of thumb",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3188"
+ },
+ {
+  "name": "proximal phalanx of left index finger",
+  "bone": "proximal phalanx of index finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3313"
+ },
+ {
+  "name": "middle phalanx of left index finger",
+  "bone": "middle phalanx of index finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3296"
+ },
+ {
+  "name": "distal phalanx of left index finger",
+  "bone": "distal phalanx of index finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3183"
+ },
+ {
+  "name": "proximal phalanx of left middle finger",
+  "bone": "proximal phalanx of middle finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3316"
+ },
+ {
+  "name": "middle phalanx of left middle finger",
+  "bone": "middle phalanx of middle finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3299"
+ },
+ {
+  "name": "distal phalanx of left middle finger",
+  "bone": "distal phalanx of middle finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3186"
+ },
+ {
+  "name": "proximal phalanx of left ring finger",
+  "bone": "proximal phalanx of ring finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3317"
+ },
+ {
+  "name": "middle phalanx of left ring finger",
+  "bone": "middle phalanx of ring finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3291"
+ },
+ {
+  "name": "distal phalanx of left ring finger",
+  "bone": "distal phalanx of ring finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3187"
+ },
+ {
+  "name": "proximal phalanx of left little finger",
+  "bone": "proximal phalanx of little finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3314"
+ },
+ {
+  "name": "middle phalanx of left little finger",
+  "bone": "middle phalanx of little finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3297"
+ },
+ {
+  "name": "distal phalanx of left little finger",
+  "bone": "distal phalanx of little finger",
+  "group": "Phalanges of the hand",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3184"
+ }
+]

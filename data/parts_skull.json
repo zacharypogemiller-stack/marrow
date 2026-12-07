@@ -1,0 +1,458 @@
+[
+ {
+  "name": "right parietal bone",
+  "bone": "parietal bone",
+  "group": "Cranial bones",
+  "side": "right",
+  "colour": "#61afda",
+  "source": "BodyParts3D 4.0 FJ3380"
+ },
+ {
+  "name": "left parietal bone",
+  "bone": "parietal bone",
+  "group": "Cranial bones",
+  "side": "left",
+  "colour": "#61afda",
+  "source": "BodyParts3D 4.0 FJ3274"
+ },
+ {
+  "name": "right temporal bone",
+  "bone": "temporal bone",
+  "group": "Cranial bones",
+  "side": "right",
+  "colour": "#dd7767",
+  "source": "BodyParts3D 4.0 FJ3386"
+ },
+ {
+  "name": "left temporal bone",
+  "bone": "temporal bone",
+  "group": "Cranial bones",
+  "side": "left",
+  "colour": "#dd7767",
+  "source": "BodyParts3D 4.0 FJ3281"
+ },
+ {
+  "name": "right maxilla",
+  "bone": "maxilla",
+  "group": "Facial bones",
+  "side": "right",
+  "colour": "#7cc39d",
+  "source": "BodyParts3D 4.0 FJ3375"
+ },
+ {
+  "name": "left maxilla",
+  "bone": "maxilla",
+  "group": "Facial bones",
+  "side": "left",
+  "colour": "#7cc39d",
+  "source": "BodyParts3D 4.0 FJ3269"
+ },
+ {
+  "name": "right palatine bone",
+  "bone": "palatine bone",
+  "group": "Facial bones",
+  "side": "right",
+  "colour": "#c35f92",
+  "source": "BodyParts3D 4.0 FJ3379"
+ },
+ {
+  "name": "left palatine bone",
+  "bone": "palatine bone",
+  "group": "Facial bones",
+  "side": "left",
+  "colour": "#c35f92",
+  "source": "BodyParts3D 4.0 FJ3273"
+ },
+ {
+  "name": "right zygomatic bone",
+  "bone": "zygomatic bone",
+  "group": "Facial bones",
+  "side": "right",
+  "colour": "#6589db",
+  "source": "BodyParts3D 4.0 FJ3392"
+ },
+ {
+  "name": "left zygomatic bone",
+  "bone": "zygomatic bone",
+  "group": "Facial bones",
+  "side": "left",
+  "colour": "#6589db",
+  "source": "BodyParts3D 4.0 FJ3287"
+ },
+ {
+  "name": "right nasal bone",
+  "bone": "nasal bone",
+  "group": "Facial bones",
+  "side": "right",
+  "colour": "#e57f4f",
+  "source": "BodyParts3D 4.0 FJ3378"
+ },
+ {
+  "name": "left nasal bone",
+  "bone": "nasal bone",
+  "group": "Facial bones",
+  "side": "left",
+  "colour": "#e57f4f",
+  "source": "BodyParts3D 4.0 FJ3272"
+ },
+ {
+  "name": "right lacrimal bone",
+  "bone": "lacrimal bone",
+  "group": "Facial bones",
+  "side": "right",
+  "colour": "#adc35e",
+  "source": "BodyParts3D 4.0 FJ3371"
+ },
+ {
+  "name": "left lacrimal bone",
+  "bone": "lacrimal bone",
+  "group": "Facial bones",
+  "side": "left",
+  "colour": "#adc35e",
+  "source": "BodyParts3D 4.0 FJ3265"
+ },
+ {
+  "name": "right inferior nasal concha",
+  "bone": "inferior nasal concha",
+  "group": "Facial bones",
+  "side": "right",
+  "colour": "#d96a7e",
+  "source": "BodyParts3D 4.0 FJ3369"
+ },
+ {
+  "name": "left inferior nasal concha",
+  "bone": "inferior nasal concha",
+  "group": "Facial bones",
+  "side": "left",
+  "colour": "#d96a7e",
+  "source": "BodyParts3D 4.0 FJ3263"
+ },
+ {
+  "name": "frontal bone",
+  "bone": "frontal bone",
+  "group": "Cranial bones",
+  "side": "mid",
+  "colour": "#e0b771",
+  "source": "BodyParts3D 4.0 FJ3200"
+ },
+ {
+  "name": "occipital bone",
+  "bone": "occipital bone",
+  "group": "Cranial bones",
+  "side": "mid",
+  "colour": "#56a76a",
+  "source": "BodyParts3D 4.0 FJ3309"
+ },
+ {
+  "name": "sphenoid bone",
+  "bone": "sphenoid bone",
+  "group": "Cranial bones",
+  "side": "mid",
+  "colour": "#8d6cc2",
+  "source": "BodyParts3D 4.0 FJ3394"
+ },
+ {
+  "name": "ethmoid",
+  "bone": "ethmoid",
+  "group": "Cranial bones",
+  "side": "mid",
+  "colour": "#24c1c9",
+  "source": "BodyParts3D 4.0 FJ3199"
+ },
+ {
+  "name": "vomer",
+  "bone": "vomer",
+  "group": "Facial bones",
+  "side": "mid",
+  "colour": "#0086b3",
+  "source": "BodyParts3D 4.0 FJ3395"
+ },
+ {
+  "name": "mandible",
+  "bone": "mandible",
+  "group": "Facial bones",
+  "side": "mid",
+  "colour": "#e9b082",
+  "source": "BodyParts3D 4.0 FJ3289"
+ },
+ {
+  "name": "hyoid bone",
+  "bone": "hyoid bone",
+  "group": "Hyoid bone",
+  "side": "mid",
+  "colour": "#2baea1",
+  "source": "BodyParts3D 4.0 FJ2772"
+ },
+ {
+  "name": "left lower central secondary incisor tooth",
+  "bone": "lower central incisor",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1258"
+ },
+ {
+  "name": "left lower first secondary molar tooth",
+  "bone": "lower first molar",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1254"
+ },
+ {
+  "name": "left lower first secondary premolar tooth",
+  "bone": "lower first premolar",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1255"
+ },
+ {
+  "name": "left lower lateral secondary incisor tooth",
+  "bone": "lower lateral incisor",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1259"
+ },
+ {
+  "name": "left lower second secondary molar tooth",
+  "bone": "lower second molar",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1256"
+ },
+ {
+  "name": "left lower second secondary premolar tooth",
+  "bone": "lower second premolar",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1257"
+ },
+ {
+  "name": "left lower secondary canine tooth",
+  "bone": "lower canine",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1260"
+ },
+ {
+  "name": "left upper central secondary incisor tooth",
+  "bone": "upper central incisor",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1265"
+ },
+ {
+  "name": "left upper first secondary molar tooth",
+  "bone": "upper first molar",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1261"
+ },
+ {
+  "name": "left upper first secondary premolar tooth",
+  "bone": "upper first premolar",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1262"
+ },
+ {
+  "name": "left upper lateral secondary incisor tooth",
+  "bone": "upper lateral incisor",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1266"
+ },
+ {
+  "name": "left upper second secondary molar tooth",
+  "bone": "upper second molar",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1263"
+ },
+ {
+  "name": "left upper second secondary premolar tooth",
+  "bone": "upper second premolar",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1264"
+ },
+ {
+  "name": "left upper secondary canine tooth",
+  "bone": "upper canine",
+  "group": "Teeth",
+  "side": "left",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1267"
+ },
+ {
+  "name": "right lower central secondary incisor tooth",
+  "bone": "lower central incisor",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1272"
+ },
+ {
+  "name": "right lower first secondary molar tooth",
+  "bone": "lower first molar",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1268"
+ },
+ {
+  "name": "right lower first secondary premolar tooth",
+  "bone": "lower first premolar",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1269"
+ },
+ {
+  "name": "right lower lateral secondary incisor tooth",
+  "bone": "lower lateral incisor",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1273"
+ },
+ {
+  "name": "right lower second secondary molar tooth",
+  "bone": "lower second molar",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1270"
+ },
+ {
+  "name": "right lower second secondary premolar tooth",
+  "bone": "lower second premolar",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1271"
+ },
+ {
+  "name": "right lower secondary canine tooth",
+  "bone": "lower canine",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1274"
+ },
+ {
+  "name": "right upper central secondary incisor tooth",
+  "bone": "upper central incisor",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1279"
+ },
+ {
+  "name": "right upper first secondary molar tooth",
+  "bone": "upper first molar",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1276"
+ },
+ {
+  "name": "right upper first secondary premolar tooth",
+  "bone": "upper first premolar",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1277"
+ },
+ {
+  "name": "right upper lateral secondary incisor tooth",
+  "bone": "upper lateral incisor",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1280"
+ },
+ {
+  "name": "right upper second secondary molar tooth",
+  "bone": "upper second molar",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1275"
+ },
+ {
+  "name": "right upper second secondary premolar tooth",
+  "bone": "upper second premolar",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1278"
+ },
+ {
+  "name": "right upper secondary canine tooth",
+  "bone": "upper canine",
+  "group": "Teeth",
+  "side": "right",
+  "colour": "#ede8d6",
+  "source": "BodyParts3D 4.0 FJ1281"
+ },
+ {
+  "name": "right malleus",
+  "bone": "malleus",
+  "group": "Ear ossicles",
+  "side": "right",
+  "colour": "#ed7477",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "left malleus",
+  "bone": "malleus",
+  "group": "Ear ossicles",
+  "side": "left",
+  "colour": "#ed7477",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "right incus",
+  "bone": "incus",
+  "group": "Ear ossicles",
+  "side": "right",
+  "colour": "#b4b53d",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "left incus",
+  "bone": "incus",
+  "group": "Ear ossicles",
+  "side": "left",
+  "colour": "#b4b53d",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "right stapes",
+  "bone": "stapes",
+  "group": "Ear ossicles",
+  "side": "right",
+  "colour": "#5294e6",
+  "source": "Modelled in Blender, simplified"
+ },
+ {
+  "name": "left stapes",
+  "bone": "stapes",
+  "group": "Ear ossicles",
+  "side": "left",
+  "colour": "#5294e6",
+  "source": "Modelled in Blender, simplified"
+ }
+]

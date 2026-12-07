@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Marrow: a skeleton atlas</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Learn every bone of the human skeleton on a 3D model.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{
+  "three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+}}
+</script>
+</head>
+<body>
+<nav aria-label="Sections">
+  <a class="brand" href="#/skull"><b>Marrow</b><small>skeleton atlas</small></a>
+  <label class="search">
+    <span class="sr">Find a bone</span>
+    <input id="find" type="search" placeholder="Find a bone" autocomplete="off" spellcheck="false">
+    <kbd class="mono">/</kbd>
+  </label>
+  <ul id="found" class="found" role="listbox" hidden></ul>
+  <ol id="sections" class="sections"></ol>
+  <p class="later">Joints and ligaments come later.</p>
+  <p class="foot">Your progress stays in this browser.</p>
+</nav>
+
+<main id="viewer">
+  <div class="crumb"><span>Skeleton</span> / <b id="crumb"></b></div>
+  <div class="plate" id="plate"></div>
+  <canvas id="gl" aria-label="3D model. Drag to turn, scroll to zoom, click a bone."></canvas>
+  <svg id="lead" class="lead" aria-hidden="true"></svg>
+  <div id="tag" class="tag" hidden></div>
+  <div id="status" class="status" role="status">Loading</div>
+  <div class="toolbar" role="toolbar" aria-label="3D view">
+    <button data-act="reset" title="Reset view (R)">Reset</button>
+    <button data-act="pull" aria-pressed="false" title="Pull apart (P)">Pull apart</button>
+    <button data-act="hide" title="Hide the chosen bone (H)">Hide</button>
+    <button data-act="isolate" title="Show only the chosen bone (I)">Isolate</button>
+    <button data-act="xray" aria-pressed="false" title="See through (X)">X-ray</button>
+    <button data-act="peel" aria-pressed="false" title="Peel: click a bone to fade it out of the way, to reach the ones inside (E, or Option-click)">Peel</button>
+    <button data-act="showall" title="Show every bone (A)">Show all</button>
+    <button data-act="undo" title="Undo (U)">Undo</button>
+  </div>
+  <p class="hint">Drag to turn · click again to go deeper · Option-click to peel</p>
+  <p class="credit">Models: <a href="#credits" id="creditlink">BodyParts3D, © DBCLS, CC BY 4.0, changed</a></p>
+</main>
+
+<aside id="panel">
+  <p class="kicker mono" id="kicker"></p>
+  <h1 id="title"></h1>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-bones" aria-selected="true" aria-controls="bones">Bones</button>
+    <button role="tab" id="tab-practice" aria-selected="false" aria-controls="practice">Practice</button>
+  </div>
+  <section id="bones" role="tabpanel" aria-labelledby="tab-bones"></section>
+  <section id="practice" role="tabpanel" aria-labelledby="tab-practice" hidden></section>
+</aside>
+
+<dialog id="credits">
+  <h2>Credits</h2>
+  <p>Bone models from <b>BodyParts3D</b>, © The Database Center for Life Science, licensed under CC Attribution 4.0 International. Marrow cleaned, split, named and coloured them in Blender.</p>
+  <p>Made from scratch in Blender, simplified: the ear bones (malleus, incus, stapes), the coccyx, and costal cartilages 8 to 10.</p>
+  <p>For learning only. Not for medical decisions.</p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+[
+ {
+  "name": "atlas",
+  "bone": "atlas",
+  "group": "Cervical vertebrae",
+  "side": "mid",
+  "colour": "#ffa08f",
+  "source": "BodyParts3D 4.0 FJ3176"
+ },
+ {
+  "name": "axis",
+  "bone": "axis",
+  "group": "Cervical vertebrae",
+  "side": "mid",
+  "colour": "#dd7767",
+  "source": "BodyParts3D 4.0 FJ3177"
+ },
+ {
+  "name": "third cervical vertebra",
+  "bone": "third cervical vertebra",
+  "group": "Cervical vertebrae",
+  "side": "mid",
+  "colour": "#d87a6b",
+  "source": "BodyParts3D 4.0 FJ3161"
+ },
+ {
+  "name": "fourth cervical vertebra",
+  "bone": "fourth cervical vertebra",
+  "group": "Cervical vertebrae",
+  "side": "mid",
+  "colour": "#ffa08f",
+  "source": "BodyParts3D 4.0 FJ3164"
+ },
+ {
+  "name": "fifth cervical vertebra",
+  "bone": "fifth cervical vertebra",
+  "group": "Cervical vertebrae",
+  "side": "mid",
+  "colour": "#d87a6b",
+  "source": "BodyParts3D 4.0 FJ3167"
+ },
+ {
+  "name": "sixth cervical vertebra",
+  "bone": "sixth cervical vertebra",
+  "group": "Cervical vertebrae",
+  "side": "mid",
+  "colour": "#ffa08f",
+  "source": "BodyParts3D 4.0 FJ3170"
+ },
+ {
+  "name": "seventh cervical vertebra",
+  "bone": "seventh cervical vertebra",
+  "group": "Cervical vertebrae",
+  "side": "mid",
+  "colour": "#d87a6b",
+  "source": "BodyParts3D 4.0 FJ3172"
+ },
+ {
+  "name": "first thoracic vertebra",
+  "bone": "first thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#54a2cd",
+  "source": "BodyParts3D 4.0 FJ3158"
+ },
+ {
+  "name": "second thoracic vertebra",
+  "bone": "second thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#7ac8f5",
+  "source": "BodyParts3D 4.0 FJ3160"
+ },
+ {
+  "name": "third thoracic vertebra",
+  "bone": "third thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#54a2cd",
+  "source": "BodyParts3D 4.0 FJ3163"
+ },
+ {
+  "name": "fourth thoracic vertebra",
+  "bone": "fourth thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#7ac8f5",
+  "source": "BodyParts3D 4.0 FJ3166"
+ },
+ {
+  "name": "fifth thoracic vertebra",
+  "bone": "fifth thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#54a2cd",
+  "source": "BodyParts3D 4.0 FJ3169"
+ },
+ {
+  "name": "sixth thoracic vertebra",
+  "bone": "sixth thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#7ac8f5",
+  "source": "BodyParts3D 4.0 FJ3171"
+ },
+ {
+  "name": "seventh thoracic vertebra",
+  "bone": "seventh thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#54a2cd",
+  "source": "BodyParts3D 4.0 FJ3173"
+ },
+ {
+  "name": "eighth thoracic vertebra",
+  "bone": "eighth thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#7ac8f5",
+  "source": "BodyParts3D 4.0 FJ3174"
+ },
+ {
+  "name": "ninth thoracic vertebra",
+  "bone": "ninth thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#54a2cd",
+  "source": "BodyParts3D 4.0 FJ3175"
+ },
+ {
+  "name": "tenth thoracic vertebra",
+  "bone": "tenth thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#7ac8f5",
+  "source": "BodyParts3D 4.0 FJ3154"
+ },
+ {
+  "name": "eleventh thoracic vertebra",
+  "bone": "eleventh thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#54a2cd",
+  "source": "BodyParts3D 4.0 FJ3155"
+ },
+ {
+  "name": "twelfth thoracic vertebra",
+  "bone": "twelfth thoracic vertebra",
+  "group": "Thoracic vertebrae",
+  "side": "mid",
+  "colour": "#7ac8f5",
+  "source": "BodyParts3D 4.0 FJ3156"
+ },
+ {
+  "name": "first lumbar vertebra",
+  "bone": "first lumbar vertebra",
+  "group": "Lumbar vertebrae",
+  "side": "mid",
+  "colour": "#63ab74",
+  "source": "BodyParts3D 4.0 FJ3157"
+ },
+ {
+  "name": "second lumbar vertebra",
+  "bone": "second lumbar vertebra",
+  "group": "Lumbar vertebrae",
+  "side": "mid",
+  "colour": "#89d298",
+  "source": "BodyParts3D 4.0 FJ3159"
+ },
+ {
+  "name": "third lumbar vertebra",
+  "bone": "third lumbar vertebra",
+  "group": "Lumbar vertebrae",
+  "side": "mid",
+  "colour": "#63ab74",
+  "source": "BodyParts3D 4.0 FJ3162"
+ },
+ {
+  "name": "fourth lumbar vertebra",
+  "bone": "fourth lumbar vertebra",
+  "group": "Lumbar vertebrae",
+  "side": "mid",
+  "colour": "#89d298",
+  "source": "BodyParts3D 4.0 FJ3165"
+ },
+ {
+  "name": "fifth lumbar vertebra",
+  "bone": "fifth lumbar vertebra",
+  "group": "Lumbar vertebrae",
+  "side": "mid",
+  "colour": "#63ab74",
+  "source": "BodyParts3D 4.0 FJ3168"
+ },
+ {
+  "name": "sacrum",
+  "bone": "sacrum",
+  "group": "Sacrum and coccyx",
+  "side": "mid",
+  "colour": "#d9b06b",
+  "source": "BodyParts3D 4.0 FJ3393"
+ },
+ {
+  "name": "coccyx",
+  "bone": "coccyx",
+  "group": "Sacrum and coccyx",
+  "side": "mid",
+  "colour": "#9e80d1",
+  "source": "Modelled in Blender, simplified"
+ }
+]

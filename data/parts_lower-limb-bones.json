@@ -1,0 +1,498 @@
+[
+ {
+  "name": "right hip bone",
+  "bone": "hip bone",
+  "group": "Hip bone",
+  "side": "right",
+  "colour": "#76be86",
+  "source": "BodyParts3D 4.0 FJ3152"
+ },
+ {
+  "name": "right femur",
+  "bone": "femur",
+  "group": "Thigh and knee",
+  "side": "right",
+  "colour": "#5eb6e6",
+  "source": "BodyParts3D 4.0 FJ3365"
+ },
+ {
+  "name": "right patella",
+  "bone": "patella",
+  "group": "Thigh and knee",
+  "side": "right",
+  "colour": "#cfa354",
+  "source": "BodyParts3D 4.0 FJ3381"
+ },
+ {
+  "name": "right tibia",
+  "bone": "tibia",
+  "group": "Leg",
+  "side": "right",
+  "colour": "#e89081",
+  "source": "BodyParts3D 4.0 FJ3387"
+ },
+ {
+  "name": "right fibula",
+  "bone": "fibula",
+  "group": "Leg",
+  "side": "right",
+  "colour": "#b59be6",
+  "source": "BodyParts3D 4.0 FJ3366"
+ },
+ {
+  "name": "right talus",
+  "bone": "talus",
+  "group": "Tarsal bones",
+  "side": "right",
+  "colour": "#ff9d9e",
+  "source": "BodyParts3D 4.0 FJ3385"
+ },
+ {
+  "name": "right calcaneus",
+  "bone": "calcaneus",
+  "group": "Tarsal bones",
+  "side": "right",
+  "colour": "#cd9141",
+  "source": "BodyParts3D 4.0 FJ3360"
+ },
+ {
+  "name": "navicular bone of right foot",
+  "bone": "navicular bone of foot",
+  "group": "Tarsal bones",
+  "side": "right",
+  "colour": "#b1ca70",
+  "source": "BodyParts3D 4.0 FJ3308"
+ },
+ {
+  "name": "right cuboid bone",
+  "bone": "cuboid bone",
+  "group": "Tarsal bones",
+  "side": "right",
+  "colour": "#35b697",
+  "source": "BodyParts3D 4.0 FJ3364"
+ },
+ {
+  "name": "right medial cuneiform bone",
+  "bone": "medial cuneiform bone",
+  "group": "Tarsal bones",
+  "side": "right",
+  "colour": "#57cef7",
+  "source": "BodyParts3D 4.0 FJ3377"
+ },
+ {
+  "name": "right intermediate cuneiform bone",
+  "bone": "intermediate cuneiform bone",
+  "group": "Tarsal bones",
+  "side": "right",
+  "colour": "#8998e9",
+  "source": "BodyParts3D 4.0 FJ3370"
+ },
+ {
+  "name": "right lateral cuneiform bone",
+  "bone": "lateral cuneiform bone",
+  "group": "Tarsal bones",
+  "side": "right",
+  "colour": "#e6a2e7",
+  "source": "BodyParts3D 4.0 FJ3373"
+ },
+ {
+  "name": "right first metatarsal bone",
+  "bone": "first metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "right",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3351"
+ },
+ {
+  "name": "right second metatarsal bone",
+  "bone": "second metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "right",
+  "colour": "#f0ad7f",
+  "source": "BodyParts3D 4.0 FJ3353"
+ },
+ {
+  "name": "right third metatarsal bone",
+  "bone": "third metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "right",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3355"
+ },
+ {
+  "name": "right fourth metatarsal bone",
+  "bone": "fourth metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "right",
+  "colour": "#f0ad7f",
+  "source": "BodyParts3D 4.0 FJ3357"
+ },
+ {
+  "name": "right fifth metatarsal bone",
+  "bone": "fifth metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "right",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3359"
+ },
+ {
+  "name": "proximal phalanx of right big toe",
+  "bone": "proximal phalanx of big toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3310"
+ },
+ {
+  "name": "distal phalanx of right big toe",
+  "bone": "distal phalanx of big toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3192"
+ },
+ {
+  "name": "proximal phalanx of right second toe",
+  "bone": "proximal phalanx of second toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3319"
+ },
+ {
+  "name": "middle phalanx of right second toe",
+  "bone": "middle phalanx of second toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3300"
+ },
+ {
+  "name": "distal phalanx of right second toe",
+  "bone": "distal phalanx of second toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3189"
+ },
+ {
+  "name": "proximal phalanx of right third toe",
+  "bone": "proximal phalanx of third toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3320"
+ },
+ {
+  "name": "middle phalanx of right third toe",
+  "bone": "middle phalanx of third toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3301"
+ },
+ {
+  "name": "distal phalanx of right third toe",
+  "bone": "distal phalanx of third toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3190"
+ },
+ {
+  "name": "proximal phalanx of right fourth toe",
+  "bone": "proximal phalanx of fourth toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3321"
+ },
+ {
+  "name": "middle phalanx of right fourth toe",
+  "bone": "middle phalanx of fourth toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3302"
+ },
+ {
+  "name": "distal phalanx of right fourth toe",
+  "bone": "distal phalanx of fourth toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3191"
+ },
+ {
+  "name": "proximal phalanx of right little toe",
+  "bone": "proximal phalanx of little toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3324"
+ },
+ {
+  "name": "middle phalanx of right little toe",
+  "bone": "middle phalanx of little toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3305"
+ },
+ {
+  "name": "distal phalanx of right little toe",
+  "bone": "distal phalanx of little toe",
+  "group": "Phalanges of the foot",
+  "side": "right",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3195"
+ },
+ {
+  "name": "left hip bone",
+  "bone": "hip bone",
+  "group": "Hip bone",
+  "side": "left",
+  "colour": "#76be86",
+  "source": "BodyParts3D 4.0 FJ3288"
+ },
+ {
+  "name": "left femur",
+  "bone": "femur",
+  "group": "Thigh and knee",
+  "side": "left",
+  "colour": "#5eb6e6",
+  "source": "BodyParts3D 4.0 FJ3259"
+ },
+ {
+  "name": "left patella",
+  "bone": "patella",
+  "group": "Thigh and knee",
+  "side": "left",
+  "colour": "#cfa354",
+  "source": "BodyParts3D 4.0 FJ3275"
+ },
+ {
+  "name": "left tibia",
+  "bone": "tibia",
+  "group": "Leg",
+  "side": "left",
+  "colour": "#e89081",
+  "source": "BodyParts3D 4.0 FJ3282"
+ },
+ {
+  "name": "left fibula",
+  "bone": "fibula",
+  "group": "Leg",
+  "side": "left",
+  "colour": "#b59be6",
+  "source": "BodyParts3D 4.0 FJ3260"
+ },
+ {
+  "name": "left talus",
+  "bone": "talus",
+  "group": "Tarsal bones",
+  "side": "left",
+  "colour": "#ff9d9e",
+  "source": "BodyParts3D 4.0 FJ3280"
+ },
+ {
+  "name": "left calcaneus",
+  "bone": "calcaneus",
+  "group": "Tarsal bones",
+  "side": "left",
+  "colour": "#cd9141",
+  "source": "BodyParts3D 4.0 FJ3256"
+ },
+ {
+  "name": "navicular bone of left foot",
+  "bone": "navicular bone of foot",
+  "group": "Tarsal bones",
+  "side": "left",
+  "colour": "#b1ca70",
+  "source": "BodyParts3D 4.0 FJ3307"
+ },
+ {
+  "name": "left cuboid bone",
+  "bone": "cuboid bone",
+  "group": "Tarsal bones",
+  "side": "left",
+  "colour": "#35b697",
+  "source": "BodyParts3D 4.0 FJ3258"
+ },
+ {
+  "name": "left medial cuneiform bone",
+  "bone": "medial cuneiform bone",
+  "group": "Tarsal bones",
+  "side": "left",
+  "colour": "#57cef7",
+  "source": "BodyParts3D 4.0 FJ3271"
+ },
+ {
+  "name": "left intermediate cuneiform bone",
+  "bone": "intermediate cuneiform bone",
+  "group": "Tarsal bones",
+  "side": "left",
+  "colour": "#8998e9",
+  "source": "BodyParts3D 4.0 FJ3264"
+ },
+ {
+  "name": "left lateral cuneiform bone",
+  "bone": "lateral cuneiform bone",
+  "group": "Tarsal bones",
+  "side": "left",
+  "colour": "#e6a2e7",
+  "source": "BodyParts3D 4.0 FJ3267"
+ },
+ {
+  "name": "left first metatarsal bone",
+  "bone": "first metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "left",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3241"
+ },
+ {
+  "name": "left second metatarsal bone",
+  "bone": "second metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "left",
+  "colour": "#f0ad7f",
+  "source": "BodyParts3D 4.0 FJ3244"
+ },
+ {
+  "name": "left third metatarsal bone",
+  "bone": "third metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "left",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3247"
+ },
+ {
+  "name": "left fourth metatarsal bone",
+  "bone": "fourth metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "left",
+  "colour": "#f0ad7f",
+  "source": "BodyParts3D 4.0 FJ3250"
+ },
+ {
+  "name": "left fifth metatarsal bone",
+  "bone": "fifth metatarsal bone",
+  "group": "Metatarsal bones",
+  "side": "left",
+  "colour": "#c8875a",
+  "source": "BodyParts3D 4.0 FJ3253"
+ },
+ {
+  "name": "proximal phalanx of left big toe",
+  "bone": "proximal phalanx of big toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3329"
+ },
+ {
+  "name": "distal phalanx of left big toe",
+  "bone": "distal phalanx of big toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3182"
+ },
+ {
+  "name": "proximal phalanx of left second toe",
+  "bone": "proximal phalanx of second toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3328"
+ },
+ {
+  "name": "middle phalanx of left second toe",
+  "bone": "middle phalanx of second toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3293"
+ },
+ {
+  "name": "distal phalanx of left second toe",
+  "bone": "distal phalanx of second toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3179"
+ },
+ {
+  "name": "proximal phalanx of left third toe",
+  "bone": "proximal phalanx of third toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3311"
+ },
+ {
+  "name": "middle phalanx of left third toe",
+  "bone": "middle phalanx of third toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3294"
+ },
+ {
+  "name": "distal phalanx of left third toe",
+  "bone": "distal phalanx of third toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3180"
+ },
+ {
+  "name": "proximal phalanx of left fourth toe",
+  "bone": "proximal phalanx of fourth toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3312"
+ },
+ {
+  "name": "middle phalanx of left fourth toe",
+  "bone": "middle phalanx of fourth toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3295"
+ },
+ {
+  "name": "distal phalanx of left fourth toe",
+  "bone": "distal phalanx of fourth toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3181"
+ },
+ {
+  "name": "proximal phalanx of left little toe",
+  "bone": "proximal phalanx of little toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#58c8ad",
+  "source": "BodyParts3D 4.0 FJ3315"
+ },
+ {
+  "name": "middle phalanx of left little toe",
+  "bone": "middle phalanx of little toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#639be1",
+  "source": "BodyParts3D 4.0 FJ3298"
+ },
+ {
+  "name": "distal phalanx of left little toe",
+  "bone": "distal phalanx of little toe",
+  "group": "Phalanges of the foot",
+  "side": "left",
+  "colour": "#eea2d4",
+  "source": "BodyParts3D 4.0 FJ3185"
+ }
+]
