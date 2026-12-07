@@ -176,32 +176,69 @@ export function items(sec, level) {
 }
 
 // ---------- saved progress ----------
-// Per section and level: which items were seen (Learn), found (Find it) and named (Name it or Sprint) right first time.
-// An item is KNOWN when it was both found and named. A wrong answer later takes that mode's tick away again.
-const KEY = 'marrow:v2';
-const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
-const save = (d) => { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch {} };
-function prog(sec, lvl) {
-  const d = load()[`${sec}|${lvl}`] || {};
-  return { seen: new Set(d.seen || []), f: new Set(d.f || []), n: new Set(d.n || []), sprint: d.sprint || 0 };
+// Per level, shared by every section (bone names are unique across the skeleton, so the Femur known in
+// Lower limb is the Femur known in Whole skeleton too):
+//   seen: met in Learn · f: found right first time · n: named right first time (Name it or Sprint)
+//   k: KNOWN. Right first time in any test (Find it, Name it, Sprint) makes a bone known; a wrong
+//      answer, a hint or "Show me" in any test takes it away again. Learn is a warm-up and never counts.
+// Medium also counts a bone known when every one of its Hard pieces is known (left and right femur = femur).
+// Sprint bests stay per section and level.
+const KEY = 'marrow:v3';
+function load() {
+  let d; try { d = JSON.parse(localStorage.getItem(KEY)); } catch {}
+  if (d && d.levels) return d;
+  d = { levels: {}, sprint: {} };
+  try {   // carry v2 over once (v2 is left in place untouched): any find or name right first time counts as known
+    const old = JSON.parse(localStorage.getItem('marrow:v2')) || {};
+    for (const [key, v] of Object.entries(old)) {
+      const lvl = key.split('|')[1], L = (d.levels[lvl] ||= { seen: [], f: [], n: [], k: [] });
+      for (const x of ['seen', 'f', 'n']) L[x] = [...new Set([...L[x], ...(v[x] || [])])];
+      L.k = [...new Set([...L.k, ...(v.f || []), ...(v.n || [])])];
+      if (v.sprint) d.sprint[key] = Math.max(d.sprint[key] || 0, v.sprint);
+    }
+  } catch {}
+  save(d);
+  return d;
 }
-function keep(sec, lvl, p) { const d = load(); d[`${sec}|${lvl}`] = { seen: [...p.seen], f: [...p.f], n: [...p.n], sprint: p.sprint, at: Date.now() }; save(d); }
+const save = (d) => { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch {} };
+// parts (optional): the section's parts, so Medium can count bones whose Hard pieces are all known
+function prog(sec, lvl, parts) {
+  const d = load(), L = d.levels[lvl] || {};
+  const p = { sec, lvl, seen: new Set(L.seen || []), f: new Set(L.f || []), n: new Set(L.n || []), k: new Set(L.k || []), sprint: d.sprint[`${sec}|${lvl}`] || 0, viaHard: new Set() };
+  if (lvl === 'medium' && parts) {
+    const hard = new Set((d.levels.hard || {}).k || []), pieces = new Map();
+    for (const x of parts) { if (!pieces.has(x.bone)) pieces.set(x.bone, []); pieces.get(x.bone).push(x.name); }
+    for (const [bone, names] of pieces) if (names.every((n) => hard.has(n))) p.viaHard.add(bone);
+  }
+  return p;
+}
+function keep(p) {
+  const d = load();
+  d.levels[p.lvl] = { seen: [...p.seen], f: [...p.f], n: [...p.n], k: [...p.k] };
+  if (p.sprint) d.sprint[`${p.sec}|${p.lvl}`] = p.sprint;
+  save(d);
+}
+const isKnown = (p, key) => p.k.has(key) || p.viaHard.has(key);
 const tickOf = (p, mode) => (mode === 'type' ? p.seen : mode === 'find' ? p.f : p.n);
 function stats(p, keys) {
   const c = (set) => keys.filter((k) => set.has(k)).length;
-  return { total: keys.length, seen: c(p.seen), found: c(p.f), named: c(p.n), known: keys.filter((k) => p.f.has(k) && p.n.has(k)).length };
+  return { total: keys.length, seen: c(p.seen), found: c(p.f), named: c(p.n), known: keys.filter((k) => isKnown(p, k)).length };
 }
 // the item keys of a level, from the parts alone (no model needed): used for the menu bars
 export function keysOf(parts, learn, lvl) {
   const src = lvl === 'hard' ? parts : learn;
   return [...new Set(src.map((p) => (lvl === 'easy' ? p.group : lvl === 'medium' ? p.bone : p.name)))];
 }
-// what to do next: the mode furthest behind (Learn, then Find it, then Name it); a review once everything is known
-function suggest(st) {
-  if (st.known === st.total) return { mode: 'recall', review: true };
-  const order = [['type', st.seen], ['find', st.found], ['recall', st.named]].filter(([m, v]) => v < st.total);
-  order.sort((a, b) => a[1] - b[1]);
-  return { mode: order[0][0], review: false };
+// what Continue does next. Everything known: a mixed review. Otherwise test the bones you have learned
+// but do not know yet (Find it, or Name it if you already found them); when fewer than half a round
+// are waiting, learn the next new batch first.
+function suggest(p, keys) {
+  const u = keys.filter((k) => !isKnown(p, k));
+  if (!u.length) return { mode: 'recall', review: true };
+  const t = u.filter((k) => p.seen.has(k)), fresh = u.length - t.length;
+  if (fresh && t.length < ROUND / 2) return { mode: 'type', review: false };
+  const needFind = t.filter((k) => !p.f.has(k)).length;
+  return { mode: needFind * 2 >= t.length ? 'find' : 'recall', review: false };
 }
 
 // ---------- the panel ----------
@@ -220,7 +257,7 @@ function renderBars() {
     const a = document.querySelector(`.sections a[data-id="${s.id}"]`); if (!a) continue;
     api.partsFor(s).then(({ parts, learn }) => {
       let d = a.querySelector('.dots'); if (!d) { d = document.createElement('span'); d.className = 'dots'; a.querySelector('span:nth-child(2)').append(d); }
-      const st = LEVELS.map((l) => stats(prog(s.id, l.id), keysOf(parts, learn, l.id)));
+      const st = LEVELS.map((l) => stats(prog(s.id, l.id, parts), keysOf(parts, learn, l.id)));
       d.innerHTML = st.map((x, i) => `<i class="${x.known === x.total ? 'full' : ''}" title="${LEVELS[i].name}: ${x.known} of ${x.total} known"><b style="width:${Math.round(x.known / x.total * 100)}%"></b></i>`).join('');
       d.setAttribute('aria-label', st.map((x, i) => `${LEVELS[i].name} ${x.known} of ${x.total} known`).join(', '));
     });
@@ -231,34 +268,37 @@ const unit = (lvl, n) => (lvl === 'easy' ? (n === 1 ? 'group' : 'groups') : lvl 
 function renderPractice() {
   const sec = api.sec; if (!sec) return;
   const el = $('#practice');
-  const st = Object.fromEntries(LEVELS.map((l) => [l.id, stats(prog(sec.id, l.id), items(sec, l.id).map((x) => x.key))]));
-  const cur = st[level], p = prog(sec.id, level), next = suggest(cur), nm = MODES.find((m) => m.id === next.mode).name;
+  const st = Object.fromEntries(LEVELS.map((l) => [l.id, stats(prog(sec.id, l.id, sec.parts), items(sec, l.id).map((x) => x.key))]));
+  const cur = st[level], p = prog(sec.id, level, sec.parts), next = suggest(p, items(sec, level).map((x) => x.key)), nm = MODES.find((m) => m.id === next.mode).name;
   const round = Math.min(ROUND, cur.total);
-  const counts = { type: ['seen', cur.seen], find: ['found', cur.found], recall: ['named', cur.named] };
+  const counts = { type: ['learned', cur.seen], find: ['found', cur.found], recall: ['named', cur.named] };
   el.innerHTML = `
     <div class="levels" role="radiogroup" aria-label="Level">
       ${LEVELS.map((l) => { const x = st[l.id]; return `<button role="radio" aria-checked="${l.id === level}" data-level="${l.id}">
         <b>${l.name}</b><span>${x.total} ${l.what}</span>
         <span class="known mono">${x.known === x.total ? 'all known' : `${x.known}/${x.total} known`}</span><i class="meter"><b style="width:${Math.round(x.known / x.total * 100)}%"></b></i></button>`; }).join('')}
     </div>
-    <button class="start" data-mode="${next.mode}" ${next.review ? 'data-review="1"' : ''}>${next.review ? 'Review' : 'Continue'}: ${nm} <span>${round} ${unit(level, round)}${next.review ? ', mixed' : ''}</span></button>
-    <p class="status-line">${cur.known === cur.total ? `You know every ${level} ${unit(level, 2)} here. ${level !== 'hard' ? `Try ${LEVELS[LEVELS.findIndex((l) => l.id === level) + 1].name} next, or keep them fresh with a review.` : 'Keep them fresh with a review or a Sprint.'}`
-      : `You know <b>${cur.known} of ${cur.total}</b> ${unit(level, 2)}. Each round asks ${round}, the ones you have not done yet first.`}</p>
+    <button class="start" data-mode="${next.mode}" ${next.review ? 'data-review="1"' : ''}>${next.review ? 'Review' : 'Continue'}: ${nm} <span>${next.review ? `${round} ${unit(level, round)}, mixed` : next.mode === 'type' ? `${Math.min(ROUND, cur.total - cur.seen)} new ${unit(level, 2)}` : `${round} ${unit(level, round)}`}</span></button>
+    <p class="status-line">${cur.known === cur.total ? `You know every ${unit(level, 1)} here. ${level !== 'hard' ? `Try ${LEVELS[LEVELS.findIndex((l) => l.id === level) + 1].name} next, or keep them fresh with a review.` : 'Keep them fresh with a review or a Sprint.'}`
+      : `You know <b>${cur.known} of ${cur.total}</b> ${unit(level, 2)}. Continue asks the ones you do not know yet.`}</p>
     <ol class="steps">
       ${MODES.map((m, i) => { const [word, n] = counts[m.id]; return `<li><button data-mode="${m.id}">
         <i class="mono">${n === cur.total ? '✓' : i + 1}</i><div><b>${m.name}</b><p>${m.how}</p></div>
         <span class="mono score">${word} ${n}/${cur.total}</span></button></li>`; }).join('')}
-      <li><button data-mode="sprint"><i class="mono">+</i><div><b>Sprint</b><p>${SPRINT_SECONDS} seconds. Name as many as you can. Counts as naming.</p></div>
+      <li><button data-mode="sprint"><i class="mono">+</i><div><b>Sprint</b><p>${SPRINT_SECONDS} seconds. Name as many as you can. Each one named first time counts as known.</p></div>
         <span class="mono score">${p.sprint ? `best ${p.sprint}` : ''}</span></button></li>
     </ol>
-    <p class="note">Known means found <i>and</i> named right first time, in any rounds. Get one wrong later and it needs doing again. Typos, any word order and short names that fit only one bone are fine.</p>
+    <p class="note">Get a ${unit(level, 1)} right first time in Find it, Name it or Sprint and it counts as known; a miss, a hint or Show me takes it off again. Progress is shared, so bones you know here count in every section.${level === 'medium' ? ' Knowing every piece of a bone in Hard counts here too.' : ''} Typos, any word order and short names that fit only one bone are fine.</p>
     <button class="linkish" id="reset-progress">Reset progress for this section</button>`;
   el.querySelectorAll('[data-level]').forEach((b) => (b.onclick = () => { level = b.dataset.level; try { localStorage.setItem('marrow:level', level); } catch {} renderPractice(); $(`#practice [data-level=${level}]`)?.focus(); }));
   el.querySelectorAll('[data-mode]').forEach((b) => (b.onclick = () => start(b.dataset.mode, null, !!b.dataset.review)));
   const rp = $('#reset-progress'); let armed = false;
   rp.onclick = () => {   // asks twice before clearing
     if (!armed) { armed = true; rp.textContent = 'Click again to clear this section’s progress'; setTimeout(() => { armed = false; rp.textContent = 'Reset progress for this section'; }, 4000); return; }
-    const d = load(); for (const k of Object.keys(d)) if (k.startsWith(`${sec.id}|`)) delete d[k]; save(d); renderPractice(); renderBars(); $('#practice .start')?.focus();
+    // progress is shared, so this clears this section's bones (at every level) from it, and its Sprint bests
+    const d = load();
+    for (const l of LEVELS) { const L = d.levels[l.id]; if (!L) continue; const mine = new Set(items(sec, l.id).map((x) => x.key)); for (const x of ['seen', 'f', 'n', 'k']) L[x] = (L[x] || []).filter((k) => !mine.has(k)); delete d.sprint[`${sec.id}|${l.id}`]; }
+    save(d); renderPractice(); renderBars(); $('#practice .start')?.focus();
   };
 }
 
@@ -266,17 +306,19 @@ function renderPractice() {
 // only: item keys to ask (the ones just missed); mixed: a review of everything, not the not-yet-done first
 function pickRound(mode, all, p, mixed) {
   if (mixed) return shuffle(all).slice(0, ROUND);
-  // a batch moves through together: Find it takes the bones you learned first, Name it the ones you found first
+  // Learn takes new bones first; a test takes the learned-but-not-known ones first, then other unknown ones,
+  // and only fills up with known ones when nothing else is left
   const rank = (x) => {
-    const k = x.key;
-    if (mode === 'type') return p.seen.has(k) ? 1 : 0;
-    if (mode === 'find') return p.f.has(k) ? 3 : p.seen.has(k) ? 0 : 1;
-    return p.n.has(k) ? 3 : p.f.has(k) ? 0 : p.seen.has(k) ? 1 : 2;
+    const k = x.key, known = isKnown(p, k);
+    if (mode === 'type') return known ? 3 : p.seen.has(k) ? 1 : 0;
+    if (known) return 3;
+    if (!p.seen.has(k)) return 2;
+    return (mode === 'find' ? p.f.has(k) : p.n.has(k)) ? 1 : 0;
   };
   return shuffle(all).sort((a, b) => rank(a) - rank(b)).slice(0, ROUND);
 }
 function start(mode, only = null, mixed = false) {
-  const sec = api.sec, all = items(sec, level), p = prog(sec.id, level);
+  const sec = api.sec, all = items(sec, level), p = prog(sec.id, level, sec.parts);
   const pool = only ? all.filter((x) => only.includes(x.key)) : mode === 'sprint' ? all : pickRound(mode, all, p, mixed);
   const keys = all.map((x) => x.key);
   game = { mode, sec: sec.id, pool, all, p, keys, before: stats(p, keys), prevSprint: p.sprint, review: !!only, queue: mode === 'sprint' ? [] : shuffle(pool), retried: new Set(), missed: new Set(), missedKeys: new Set(),
@@ -291,10 +333,13 @@ function start(mode, only = null, mixed = false) {
 }
 // save a tick (right first time) or take it away (missed), straight away so stopping early keeps it
 function mark(it, ok) {
-  const set = tickOf(game.p, game.mode === 'sprint' ? 'recall' : game.mode);
-  if (ok) set.add(it.key); else if (game.mode !== 'type') set.delete(it.key);
-  keep(game.sec, level, game.p);
+  const p = game.p, set = tickOf(p, game.mode === 'sprint' ? 'recall' : game.mode), test = game.mode !== 'type';
+  if (ok) { set.add(it.key); if (test) p.k.add(it.key); }
+  else if (test) { set.delete(it.key); p.k.delete(it.key); p.viaHard.delete(it.key); }
+  keep(p);
 }
+// the first slip on an item (wrong answer, wrong click, hint) means it was not right first time: untick it now
+function slip(it) { if (game.tries === 0 && game.mode !== 'type') mark(it, false); game.tries++; }
 // one pending step at a time: a newer step, Stop or the end cancels the older one
 function later(fn, ms) { const g = game; clearTimeout(g.timeout); g.timeout = setTimeout(() => { if (game === g) fn(); }, ms); }
 function nextItem() {
@@ -345,7 +390,7 @@ function draw(msg = '', tone = '') {
 
 function hint() {
   const typed = $('#ans')?.value || '';
-  const t = game.cur.title; game.tries++;
+  const t = game.cur.title; slip(game.cur);
   const shown = t.split(' ').map((w) => w[0] + '·'.repeat(Math.max(0, w.length - 1))).join(' ');
   if (game.mode === 'find') { api.focus(game.cur.meshes); draw('It is outlined now. Click it.'); return; }
   draw(`Starts like: <span class="mono">${esc(shown)}</span>`);
@@ -386,7 +431,8 @@ function answer(text) {
     later(nextItem, game.mode === 'sprint' ? 350 : r.close || r.partial ? 1300 : 650);
     return;
   }
-  game.tries++; game.streak = 0;
+  if (game.mode === 'type') game.tries++; else if (!r.sideWrong) slip(it);
+  game.streak = 0;
   if (game.mode === 'type') { drawFeedback(r.sideWrong ? 'Check the side.' : `Not quite. Type <b>${esc(it.title)}</b>.`, 'bad'); if (game.tries === 1) miss(it); return; }
   if (game.mode === 'sprint') { drawFeedback(r.sideWrong ? 'Right bone, wrong side.' : 'Not that one. Try again or skip.', 'bad'); return; }
   if (r.sideWrong) { drawFeedback('Right bone, wrong side. Try again.', 'bad'); return; }
@@ -402,7 +448,7 @@ function onPick(m) {
     api.focus(it.meshes, { fly: false });
     draw('Right.', 'good'); later(nextItem, 800);
   } else {
-    game.tries++; game.streak = 0;
+    slip(it); game.streak = 0;
     api.focus([m], { fly: false });   // show what was clicked, by name, so the miss teaches something
     if (game.tries >= 2) { game.locked = true; later(reveal, 900); drawFeedback(`That is the ${esc(m.userData.part.name)}.`, 'bad'); return; }
     drawFeedback(`That is the ${esc(m.userData.part.name)}. One more try.`, 'bad');
@@ -417,23 +463,22 @@ function tick() {
 
 function finish() {
   const g = game; clearInterval(g.timer); clearTimeout(g.timeout); game = null; api.setQuiz(null);
-  if (g.mode === 'sprint' && g.score > g.p.sprint) { g.p.sprint = g.score; keep(g.sec, level, g.p); }
+  if (g.mode === 'sprint' && g.score > g.p.sprint) { g.p.sprint = g.score; keep(g.p); }
   const after = stats(g.p, g.keys), gained = after.known - g.before.known, lvl = LEVELS.find((l) => l.id === level);
   renderBars();
   const name = g.mode === 'sprint' ? 'Sprint' : MODES.find((x) => x.id === g.mode).name;
   const secs = Math.round((performance.now() - g.t0) / 1000), time = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
   const allKnown = after.known === after.total, justFinished = allKnown && g.before.known < after.total;
-  const next = suggest(after), nextName = MODES.find((m) => m.id === next.mode).name;
+  const next = suggest(g.p, g.keys), nextName = MODES.find((m) => m.id === next.mode).name;
   const head = g.mode === 'sprint' ? `${g.score} named` : `${g.firstTry} of ${g.total} right first time`;
-  const u = unit(level, 2), dSeen = after.seen - g.before.seen, dFound = after.found - g.before.found;
+  const dSeen = after.seen - g.before.seen;
   const change = gained > 0 ? `<b class="up">+${gained}</b> known.`
-    : g.mode === 'type' ? (dSeen > 0 ? `${dSeen} new ${unit(level, dSeen)} learned. Find them next.` : 'Learn is a warm-up; finding and naming make a bone known.')
-    : g.mode === 'find' ? (dFound > 0 ? `<b class="up">+${dFound}</b> found. Name them next to make them known.` : 'Find and name the same bones to make them known.')
+    : g.mode === 'type' ? (dSeen > 0 ? `${dSeen} new ${unit(level, dSeen)} learned. Get them right in Find it or Name it to make them known.` : 'Learn is a warm-up. Find it, Name it and Sprint are what make a bone known.')
     : gained < 0 ? `${-gained} ${unit(level, -gained)} to redo.` : '';
   const sprintNote = g.mode === 'sprint' ? (g.score > g.prevSprint ? ' A new best.' : ` Best: ${g.prevSprint}.`) : '';
   $('#game').innerHTML = `
     <p class="kicker mono">${lvl.name} · ${name}${g.review ? ' · missed ones' : ''} · ${time}</p>
-    <h2 class="prompt done">${justFinished ? `Every ${level} ${unit(level, 2)} known` : head}</h2>
+    <h2 class="prompt done">${justFinished ? `Every ${unit(level, 1)} known` : head}</h2>
     <p class="note">${justFinished ? `${head}. ` : ''}${change}${sprintNote}${g.bestStreak >= 3 ? ` Longest run: ${g.bestStreak} in a row.` : ''}</p>
     <div class="progress"><p class="mono">${after.known} of ${after.total} ${unit(level, 2)} known</p><i class="meter"><b class="was" style="width:${Math.round(g.before.known / after.total * 100)}%"></b><b class="now" style="width:${Math.round(g.before.known / after.total * 100)}%"></b></i></div>
     ${g.missed.size ? `<p class="grp"><span>To look at again</span><span class="mono">${g.missed.size}</span></p><ul class="missed">${[...g.missed].map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
